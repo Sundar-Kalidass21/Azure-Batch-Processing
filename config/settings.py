@@ -1,0 +1,12 @@
+import os
+
+AZURE_OPENAI_API_KEY = os.getenv("AZURE_OPENAI_API_KEY")
+AZURE_OPENAI_ENDPOINT = os.getenv("AZURE_OPENAI_ENDPOINT")
+AZURE_OPENAI_API_VERSION = "2024-02-15-preview"
+
+MODEL_DEPLOYMENT_NAME = "gpt-4o-mini"
+
+INPUT_FILE_PATH = "data/input/input.jsonl"
+OUTPUT_FILE_PATH = "data/output/output.jsonl"
+
+POLL_INTERVAL_SECONDS = 30
